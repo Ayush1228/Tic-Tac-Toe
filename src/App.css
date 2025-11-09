@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&display=swap');
+
+.board-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.board-Container {
+  height: 300px;
+  width: 300px;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* height: 100vh; */
+}
+
+.square>h5 {
+  font-size: xx-large;
+  font-family: 'Finger Paint', cursive;
+}
+
+.header {
+  color: var(--secondary-color);
+  margin-bottom: 20px;
+  font-family: 'Finger Paint', cursive;
+}
+
+.show-win>h1 {
+  color: var(--primary-color);
+  font-family: 'Finger Paint', cursive;
+}
+
+.winner-counter {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.winner-counter>h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--secondary-color);
+  font-family: 'Finger Paint', cursive;
+}
+
+.show-win {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Finger Paint', cursive;
+  font-style: oblique;
+}
+
+/* 📱 Responsive design for small screens (up to 320px width) */
+@media (max-width: 320px) {
+  .board-Container {
+    width: 250px;
+    height: 250px;
+  }
+
+  .square > h5 {
+    font-size: large;
+  }
+
+  .header {
+    font-size: 18px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .winner-counter > h2 {
+    font-size: 16px;
+  }
+
+  .show-win > h1 {
+    font-size: 20px;
+  }
+
+  .App {
+    padding: 10px;
+  }
+
+  .board-row {
+    justify-content: space-between;
+  }
+}
