@@ -1,16 +1,114 @@
-# React + Vite
+# 🎮 React Tic-Tac-Toe Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Tic-Tac-Toe game built using **React.js**.  
+This project includes player turn switching, winner detection, a winner counter, and the option to restart the game.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo  
+Click the link below to play the game online:  
+🔗 **tictactoegameappbyayush.netlify.app**
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📌 Features
 
-## Expanding the ESLint configuration
+- ✔️ Playable Tic-Tac-Toe board (3×3 grid)  
+- ✔️ Alternating turns between **X** and **O**  
+- ✔️ Winner detection using all 8 winning combinations  
+- ✔️ Shows the winner on the screen  
+- ✔️ “Play Again” button to restart game  
+- ✔️ Tracks X and O win history  
+- ✔️ Clean UI with Google Fonts  
+- ✔️ Responsive design using CSS media queries  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **React.js (Vite)**
+- **JavaScript (ES6)**
+- **CSS**
+- **Netlify (Deployment)**
+
+---
+
+## 📂 Project Structure
+
+React-Tic-Tac-Toe/
+
+│── src/
+
+│    ├── components/
+
+│    │    ├── Board.jsx
+
+│    │    ├── Square.jsx
+
+│    │    ├── ShowWin.jsx
+
+│    │    ├── WinnerCounter.jsx
+
+│ ├── App.jsx
+
+│ ├── index.css
+
+│ ├── main.jsx
+
+│
+
+│── public/
+
+│── package.json
+
+│── vite.config.js
+
+│── README.md
+
+
+---
+
+## ▶️ How to Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/your-username/React-Tic-Tac-Toe.git
+
+# Go into project folder
+cd React-Tic-Tac-Toe
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# The app will run at:
+http://localhost:5173
+
+
+```
+# 🎯 Future Improvements
+
+Add sound effects
+
+Add animations
+
+Add draw detection
+
+Add two-player online mode
+
+Add dark/light theme toggle
+
+---
+# 📄 License
+
+This project is open-source and free to use.
+
+---
+# 👨‍💻 Author
+
+Ayush Kumar
+
+React Beginner · Frontend Developer
+
